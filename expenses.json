@@ -1,0 +1,16 @@
+[
+  {
+    "amount": 20.0,
+    "category": "Bills",
+    "description": "",
+    "date": "2025-10-07",
+    "timestamp": "2025-10-07T23:57:21.420178"
+  },
+  {
+    "amount": 200.0,
+    "category": "Shopping",
+    "description": "",
+    "date": "2025-10-07",
+    "timestamp": "2025-10-07T23:57:48.692106"
+  }
+]
